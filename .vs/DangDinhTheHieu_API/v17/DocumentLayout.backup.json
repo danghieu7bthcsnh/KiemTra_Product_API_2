@@ -1,0 +1,348 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|d:\\qldatvemaybay\\dangdinhthehieu_api\\dangdinhthehieu_api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|solutionrelative:dangdinhthehieu_api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|d:\\qldatvemaybay\\dangdinhthehieu_api\\dangdinhthehieu_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|solutionrelative:dangdinhthehieu_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|d:\\qldatvemaybay\\dangdinhthehieu_api\\dangdinhthehieu_api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|solutionrelative:dangdinhthehieu_api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|d:\\qldatvemaybay\\dangdinhthehieu_api\\dangdinhthehieu_api\\mappings\\productmappingextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|solutionrelative:dangdinhthehieu_api\\mappings\\productmappingextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|d:\\qldatvemaybay\\dangdinhthehieu_api\\dangdinhthehieu_api\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|solutionrelative:dangdinhthehieu_api\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|d:\\qldatvemaybay\\dangdinhthehieu_api\\dangdinhthehieu_api\\repositories\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|solutionrelative:dangdinhthehieu_api\\repositories\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|d:\\qldatvemaybay\\dangdinhthehieu_api\\dangdinhthehieu_api\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|solutionrelative:dangdinhthehieu_api\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|d:\\qldatvemaybay\\dangdinhthehieu_api\\dangdinhthehieu_api\\services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|solutionrelative:dangdinhthehieu_api\\services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|d:\\qldatvemaybay\\dangdinhthehieu_api\\dangdinhthehieu_api\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|solutionrelative:dangdinhthehieu_api\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|d:\\qldatvemaybay\\dangdinhthehieu_api\\dangdinhthehieu_api\\dtos\\productcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|solutionrelative:dangdinhthehieu_api\\dtos\\productcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|d:\\qldatvemaybay\\dangdinhthehieu_api\\dangdinhthehieu_api\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|solutionrelative:dangdinhthehieu_api\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|d:\\qldatvemaybay\\dangdinhthehieu_api\\dangdinhthehieu_api\\dtos\\productupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|solutionrelative:dangdinhthehieu_api\\dtos\\productupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|d:\\qldatvemaybay\\dangdinhthehieu_api\\dangdinhthehieu_api\\dtos\\productqueryparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|solutionrelative:dangdinhthehieu_api\\dtos\\productqueryparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|d:\\qldatvemaybay\\dangdinhthehieu_api\\dangdinhthehieu_api\\dangdinhthehieu_api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|solutionrelative:dangdinhthehieu_api\\dangdinhthehieu_api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|d:\\qldatvemaybay\\dangdinhthehieu_api\\dangdinhthehieu_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|solutionrelative:dangdinhthehieu_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\Migrations\\20251106082150_Init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DangDinhTheHieu_API\\Migrations\\20251106082150_Init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|d:\\qldatvemaybay\\dangdinhthehieu_api\\dangdinhthehieu_api\\validators\\productupdatedtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|solutionrelative:dangdinhthehieu_api\\validators\\productupdatedtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|d:\\qldatvemaybay\\dangdinhthehieu_api\\dangdinhthehieu_api\\validators\\productcreatedtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A74CD007-FAB9-40BF-9D3F-7691BECA7080}|DangDinhTheHieu_API\\DangDinhTheHieu_API.csproj|solutionrelative:dangdinhthehieu_api\\validators\\productcreatedtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductMappingExtensions.cs",
+              "DocumentMoniker": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\Mappings\\ProductMappingExtensions.cs",
+              "RelativeDocumentMoniker": "DangDinhTheHieu_API\\Mappings\\ProductMappingExtensions.cs",
+              "ToolTip": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\Mappings\\ProductMappingExtensions.cs",
+              "RelativeToolTip": "DangDinhTheHieu_API\\Mappings\\ProductMappingExtensions.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAwwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:19:30.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\Repositories\\Interfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "DangDinhTheHieu_API\\Repositories\\Interfaces\\IProductRepository.cs",
+              "ToolTip": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\Repositories\\Interfaces\\IProductRepository.cs",
+              "RelativeToolTip": "DangDinhTheHieu_API\\Repositories\\Interfaces\\IProductRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:18:29.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "DangDinhTheHieu_API\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "DangDinhTheHieu_API\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:18:09.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "DangDinhTheHieu_API\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "DangDinhTheHieu_API\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:20:14.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\Program.cs",
+              "RelativeDocumentMoniker": "DangDinhTheHieu_API\\Program.cs",
+              "ToolTip": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\Program.cs",
+              "RelativeToolTip": "DangDinhTheHieu_API\\Program.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAUwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:20:27.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\Services\\Interfaces\\IProductService.cs",
+              "RelativeDocumentMoniker": "DangDinhTheHieu_API\\Services\\Interfaces\\IProductService.cs",
+              "ToolTip": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\Services\\Interfaces\\IProductService.cs",
+              "RelativeToolTip": "DangDinhTheHieu_API\\Services\\Interfaces\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:19:04.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "DangDinhTheHieu_API\\Models\\Product.cs",
+              "ToolTip": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\Models\\Product.cs",
+              "RelativeToolTip": "DangDinhTheHieu_API\\Models\\Product.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA9wBEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:16:04.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "DangDinhTheHieu_API\\Repositories\\ProductRepository.cs",
+              "ToolTip": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "DangDinhTheHieu_API\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAuwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:18:46.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "DangDinhTheHieu_API\\Services\\ProductService.cs",
+              "ToolTip": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\Services\\ProductService.cs",
+              "RelativeToolTip": "DangDinhTheHieu_API\\Services\\ProductService.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAQwCcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:19:51.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductCreateDto.cs",
+              "DocumentMoniker": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\DTOs\\ProductCreateDto.cs",
+              "RelativeDocumentMoniker": "DangDinhTheHieu_API\\DTOs\\ProductCreateDto.cs",
+              "ToolTip": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\DTOs\\ProductCreateDto.cs",
+              "RelativeToolTip": "DangDinhTheHieu_API\\DTOs\\ProductCreateDto.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:16:39.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\DTOs\\ProductDto.cs",
+              "RelativeDocumentMoniker": "DangDinhTheHieu_API\\DTOs\\ProductDto.cs",
+              "ToolTip": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\DTOs\\ProductDto.cs",
+              "RelativeToolTip": "DangDinhTheHieu_API\\DTOs\\ProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:16:28.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductUpdateDto.cs",
+              "DocumentMoniker": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\DTOs\\ProductUpdateDto.cs",
+              "RelativeDocumentMoniker": "DangDinhTheHieu_API\\DTOs\\ProductUpdateDto.cs",
+              "ToolTip": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\DTOs\\ProductUpdateDto.cs",
+              "RelativeToolTip": "DangDinhTheHieu_API\\DTOs\\ProductUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:16:57.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductQueryParams.cs",
+              "DocumentMoniker": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\DTOs\\ProductQueryParams.cs",
+              "RelativeDocumentMoniker": "DangDinhTheHieu_API\\DTOs\\ProductQueryParams.cs",
+              "ToolTip": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\DTOs\\ProductQueryParams.cs",
+              "RelativeToolTip": "DangDinhTheHieu_API\\DTOs\\ProductQueryParams.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:47:48.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DangDinhTheHieu_API.http",
+              "DocumentMoniker": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\DangDinhTheHieu_API.http",
+              "RelativeDocumentMoniker": "DangDinhTheHieu_API\\DangDinhTheHieu_API.http",
+              "ToolTip": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\DangDinhTheHieu_API.http",
+              "RelativeToolTip": "DangDinhTheHieu_API\\DangDinhTheHieu_API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-11-06T09:03:21.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\appsettings.json",
+              "RelativeDocumentMoniker": "DangDinhTheHieu_API\\appsettings.json",
+              "ToolTip": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\appsettings.json",
+              "RelativeToolTip": "DangDinhTheHieu_API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-06T08:20:45.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20251106082150_Init.cs",
+              "DocumentMoniker": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\Migrations\\20251106082150_Init.cs",
+              "RelativeDocumentMoniker": "DangDinhTheHieu_API\\Migrations\\20251106082150_Init.cs",
+              "ToolTip": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\Migrations\\20251106082150_Init.cs",
+              "RelativeToolTip": "DangDinhTheHieu_API\\Migrations\\20251106082150_Init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:21:51.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProductUpdateDtoValidator.cs",
+              "DocumentMoniker": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\Validators\\ProductUpdateDtoValidator.cs",
+              "RelativeDocumentMoniker": "DangDinhTheHieu_API\\Validators\\ProductUpdateDtoValidator.cs",
+              "ToolTip": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\Validators\\ProductUpdateDtoValidator.cs",
+              "RelativeToolTip": "DangDinhTheHieu_API\\Validators\\ProductUpdateDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:17:50.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ProductCreateDtoValidator.cs",
+              "DocumentMoniker": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\Validators\\ProductCreateDtoValidator.cs",
+              "RelativeDocumentMoniker": "DangDinhTheHieu_API\\Validators\\ProductCreateDtoValidator.cs",
+              "ToolTip": "D:\\QLDatVeMayBay\\DangDinhTheHieu_API\\DangDinhTheHieu_API\\Validators\\ProductCreateDtoValidator.cs",
+              "RelativeToolTip": "DangDinhTheHieu_API\\Validators\\ProductCreateDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:17:11.959Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
